@@ -1,0 +1,14 @@
+{
+  "name": "directconnect",
+  "version": "1.0.0",
+  "description": "DirectConnect application",
+  "main": "index.js",
+  "scripts": {
+    "dev": "echo 'No dev server configured yet. Please add your framework and setup scripts.'",
+    "start": "echo 'No start script configured yet. Please add your framework and setup scripts.'",
+    "build": "echo 'No build script configured yet. Please add your framework and setup scripts.'"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
