@@ -6,6 +6,9 @@ export default function Home() {
         <p className="description">
           Welcome to your DirectConnect application
         </p>
+        <button className="start-button">
+          Get Started
+        </button>
       </div>
     </main>
   )
